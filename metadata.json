@@ -1,0 +1,8 @@
+{
+  "name": "Applied Intelligence Chatbot",
+  "description": "A sophisticated AI-powered assistant featuring contextual memory, multi-modal intent detection, image/video generation, and real-time voice interaction.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
